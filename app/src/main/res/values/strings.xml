@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Radio Nowy Świat</string>
+    <string name="play">Graj</string>
+    <string name="stop">Stop</string>
+    <string name="status_playing">Na żywo</string>
+    <string name="status_connecting">Łączenie…</string>
+    <string name="status_retrying">Brak połączenia, ponawiam…</string>
+    <string name="status_stopped">Zatrzymane</string>
+</resources>
